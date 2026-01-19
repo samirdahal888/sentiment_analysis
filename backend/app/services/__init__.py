@@ -1,0 +1,1 @@
+from services.sentiment import analyze_sentiment
